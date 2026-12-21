@@ -11,7 +11,7 @@ $ npx model-sunset .
 src/chat.ts:14   claude-3-opus-20240229   RETIRED                         → suggested: claude-opus-4-8
 src/embed.ts:3   gpt-5-mini               sunset 2026-12-11 (in 43 days)  → suggested: gpt-5.6-terra
 
-2 hardcoded model IDs: 1 retired, 1 deprecated (model list from 2026-10-29).
+2 hardcoded model IDs: 1 retired, 1 deprecated (model list from 2026-12-21).
 ```
 
 Providers retire model IDs on a schedule. On the shutdown date every request to the old ID fails, and nobody remembers which files hardcode it. `model-sunset` keeps a list of shutdown dates for Anthropic, OpenAI and Google models and tells you where your code still uses them.
