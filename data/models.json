@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-10-29",
+  "updated": "2026-12-21",
   "sources": {
     "anthropic": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
     "openai": "https://developers.openai.com/api/docs/deprecations",
@@ -15,7 +15,28 @@
       "replacement": "claude-mythos-5-1"
     },
     {
+      "id": "claude-opus-4-5-20251101",
+      "provider": "anthropic",
+      "deprecated": "2026-11-23",
+      "shutdown": "2027-01-22",
+      "replacement": "claude-opus-5-5"
+    },
+    {
+      "id": "claude-opus-4-5",
+      "provider": "anthropic",
+      "deprecated": "2026-11-23",
+      "shutdown": "2027-01-22",
+      "replacement": "claude-opus-5-5"
+    },
+    {
       "id": "claude-sonnet-4-5-20250929",
+      "provider": "anthropic",
+      "deprecated": "2026-09-30",
+      "shutdown": "2026-11-30",
+      "replacement": "claude-sonnet-5-5"
+    },
+    {
+      "id": "claude-sonnet-4-5",
       "provider": "anthropic",
       "deprecated": "2026-09-30",
       "shutdown": "2026-11-30",
@@ -155,6 +176,12 @@
       "replacement": "claude-haiku-4-5-20251001"
     },
     {
+      "id": "gpt-4o",
+      "provider": "openai",
+      "shutdown": "2027-01-14",
+      "replacement": "gpt-6-luna"
+    },
+    {
       "id": "gpt-4o-2024-08-06",
       "provider": "openai",
       "shutdown": "2027-01-14",
@@ -167,13 +194,31 @@
       "replacement": "gpt-6-luna"
     },
     {
+      "id": "gpt-4o-mini",
+      "provider": "openai",
+      "shutdown": "2027-01-14",
+      "replacement": "gpt-6-luna"
+    },
+    {
       "id": "gpt-4o-mini-2024-07-18",
       "provider": "openai",
       "shutdown": "2027-01-14",
       "replacement": "gpt-6-luna"
     },
     {
+      "id": "gpt-4.1",
+      "provider": "openai",
+      "shutdown": "2027-01-14",
+      "replacement": "gpt-6-luna"
+    },
+    {
       "id": "gpt-4.1-2025-04-14",
+      "provider": "openai",
+      "shutdown": "2027-01-14",
+      "replacement": "gpt-6-luna"
+    },
+    {
+      "id": "gpt-4.1-mini",
       "provider": "openai",
       "shutdown": "2027-01-14",
       "replacement": "gpt-6-luna"
@@ -188,7 +233,7 @@
       "id": "gpt-5.3-codex",
       "provider": "openai",
       "shutdown": "2027-04-01",
-      "replacement": "gpt-6-sol"
+      "replacement": "gpt-6.2-sol"
     },
     {
       "id": "gpt-5.4-nano",
@@ -206,13 +251,13 @@
       "id": "gpt-5.1",
       "provider": "openai",
       "shutdown": "2027-04-01",
-      "replacement": "gpt-6-sol"
+      "replacement": "gpt-6.2-sol"
     },
     {
       "id": "gpt-5.1-2025-11-13",
       "provider": "openai",
       "shutdown": "2027-04-01",
-      "replacement": "gpt-6-sol"
+      "replacement": "gpt-6.2-sol"
     },
     {
       "id": "tts-1",
@@ -353,100 +398,129 @@
       "replacement": "gpt-audio-1.5"
     },
     {
+      "id": "gpt-5.5-cyber-preview",
+      "provider": "openai",
+      "shutdown": "2027-02-01"
+    },
+    {
+      "id": "gpt-image-2",
+      "provider": "openai",
+      "shutdown": "2027-02-10",
+      "replacement": "gpt-image-2.6-sunburst"
+    },
+    {
+      "id": "gpt-image-2-2026-04-21",
+      "provider": "openai",
+      "shutdown": "2027-02-10",
+      "replacement": "gpt-image-2.6-sunburst"
+    },
+    {
+      "id": "gpt-realtime-2",
+      "provider": "openai",
+      "shutdown": "2027-06-01",
+      "replacement": "gpt-realtime-2.1"
+    },
+    {
+      "id": "gpt-live-1",
+      "provider": "openai",
+      "shutdown": "2027-06-01",
+      "replacement": "gpt-live-1.1"
+    },
+    {
       "id": "gpt-5",
       "provider": "openai",
       "shutdown": "2026-12-11",
-      "replacement": "gpt-5.6-sol"
+      "replacement": "gpt-6.2-sol"
     },
     {
       "id": "gpt-5-2025-08-07",
       "provider": "openai",
       "shutdown": "2026-12-11",
-      "replacement": "gpt-5.6-sol"
+      "replacement": "gpt-6.2-sol"
     },
     {
       "id": "gpt-5-mini",
       "provider": "openai",
       "shutdown": "2026-12-11",
-      "replacement": "gpt-5.6-terra"
+      "replacement": "gpt-6.1-terra"
     },
     {
       "id": "gpt-5-mini-2025-08-07",
       "provider": "openai",
       "shutdown": "2026-12-11",
-      "replacement": "gpt-5.6-terra"
+      "replacement": "gpt-6.1-terra"
     },
     {
       "id": "gpt-5-nano",
       "provider": "openai",
       "shutdown": "2026-12-11",
-      "replacement": "gpt-5.6-luna"
+      "replacement": "gpt-6-luna"
     },
     {
       "id": "gpt-5-nano-2025-08-07",
       "provider": "openai",
       "shutdown": "2026-12-11",
-      "replacement": "gpt-5.6-luna"
+      "replacement": "gpt-6-luna"
     },
     {
       "id": "gpt-5-pro",
       "provider": "openai",
       "shutdown": "2026-12-11",
-      "replacement": "gpt-5.6-sol"
+      "replacement": "gpt-6.2-sol"
     },
     {
       "id": "gpt-5-pro-2025-10-06",
       "provider": "openai",
       "shutdown": "2026-12-11",
-      "replacement": "gpt-5.6-sol"
+      "replacement": "gpt-6.2-sol"
     },
     {
       "id": "o3",
       "provider": "openai",
       "shutdown": "2026-12-11",
-      "replacement": "gpt-5.6-sol"
+      "replacement": "gpt-6.2-sol"
     },
     {
       "id": "o3-2025-04-16",
       "provider": "openai",
       "shutdown": "2026-12-11",
-      "replacement": "gpt-5.6-sol"
+      "replacement": "gpt-6.2-sol"
     },
     {
       "id": "o3-pro",
       "provider": "openai",
       "shutdown": "2026-12-11",
-      "replacement": "gpt-5.6-sol"
+      "replacement": "gpt-6.2-sol"
     },
     {
       "id": "o3-pro-2025-06-10",
       "provider": "openai",
       "shutdown": "2026-12-11",
-      "replacement": "gpt-5.6-sol"
+      "replacement": "gpt-6.2-sol"
     },
     {
       "id": "gpt-image-1-mini",
       "provider": "openai",
       "shutdown": "2026-12-01",
-      "replacement": "gpt-image-2.5-sunburst"
+      "replacement": "gpt-image-2.6-sunburst"
     },
     {
       "id": "gpt-image-1.5",
       "provider": "openai",
       "shutdown": "2026-12-01",
-      "replacement": "gpt-image-2.5-sunburst"
+      "replacement": "gpt-image-2.6-sunburst"
     },
     {
       "id": "gpt-image-1.5-2025-12-16",
       "provider": "openai",
       "shutdown": "2026-12-01",
-      "replacement": "gpt-image-2.5-sunburst"
+      "replacement": "gpt-image-2.6-sunburst"
     },
     {
       "id": "chatgpt-image-latest",
       "provider": "openai",
       "shutdown": "2026-12-01",
-      "replacement": "gpt-image-2.5-sunburst"
+      "replacement": "gpt-image-2.6-sunburst"
     },
     {
       "id": "gpt-5.4-cyber",
@@ -758,19 +832,19 @@
       "id": "gpt-4-0314",
       "provider": "openai",
       "shutdown": "2026-03-26",
-      "replacement": "gpt-5.6-sol"
+      "replacement": "gpt-6.2-sol"
     },
     {
       "id": "gpt-4-0125-preview",
       "provider": "openai",
       "shutdown": "2026-03-26",
-      "replacement": "gpt-5.6-sol"
+      "replacement": "gpt-6.2-sol"
     },
     {
       "id": "gpt-4-turbo-preview",
       "provider": "openai",
       "shutdown": "2026-03-26",
-      "replacement": "gpt-5.6-sol"
+      "replacement": "gpt-6.2-sol"
     },
     {
       "id": "gpt-4o-realtime-preview",
@@ -842,7 +916,7 @@
       "id": "o1-preview",
       "provider": "openai",
       "shutdown": "2025-07-28",
-      "replacement": "gpt-5.6-sol"
+      "replacement": "gpt-6.2-sol"
     },
     {
       "id": "o1-mini",
@@ -1073,6 +1147,12 @@
       "replacement": "gpt-5.6-luna"
     },
     {
+      "id": "gemini-4-argon",
+      "provider": "google",
+      "shutdown": "2026-12-15",
+      "replacement": "gemini-4-carbon"
+    },
+    {
       "id": "gemini-3.1-flash-lite",
       "provider": "google",
       "shutdown": "2027-05-07",
@@ -1081,7 +1161,7 @@
     {
       "id": "gemini-3.1-flash-tts-preview",
       "provider": "google",
-      "shutdown": "2026-11-17",
+      "shutdown": "2027-01-30",
       "replacement": "gemini-3.8-flash-tts"
     },
     {
@@ -1097,6 +1177,12 @@
       "replacement": "gemini-3.5-flash-lite"
     },
     {
+      "id": "gemini-2.5-pro",
+      "provider": "google",
+      "shutdown": "2026-12-01",
+      "replacement": "gemini-3.8-flash"
+    },
+    {
       "id": "gemini-2.5-computer-use-preview-10-2025",
       "provider": "google",
       "shutdown": "2026-07-28",
@@ -1106,19 +1192,25 @@
       "id": "gemini-2.5-pro-preview-03-25",
       "provider": "google",
       "shutdown": "2025-12-02",
-      "replacement": "gemini-3.1-pro-preview"
+      "replacement": "gemini-3.8-flash"
     },
     {
       "id": "gemini-2.5-pro-preview-05-06",
       "provider": "google",
       "shutdown": "2025-12-02",
-      "replacement": "gemini-3.1-pro-preview"
+      "replacement": "gemini-3.8-flash"
     },
     {
       "id": "gemini-2.5-pro-preview-06-05",
       "provider": "google",
       "shutdown": "2025-12-02",
-      "replacement": "gemini-3.1-pro-preview"
+      "replacement": "gemini-3.8-flash"
+    },
+    {
+      "id": "gemini-2.5-flash",
+      "provider": "google",
+      "shutdown": "2026-12-01",
+      "replacement": "gemini-3.5-flash-lite"
     },
     {
       "id": "gemini-2.5-flash-lite-preview-09-2025",
@@ -1137,6 +1229,12 @@
       "provider": "google",
       "shutdown": "2026-02-17",
       "replacement": "gemini-3.6-flash"
+    },
+    {
+      "id": "gemini-2.5-flash-preview-09-2025",
+      "provider": "google",
+      "shutdown": "2026-02-17",
+      "replacement": "gemini-3.5-flash-lite"
     },
     {
       "id": "gemini-2.0-flash",
@@ -1178,42 +1276,48 @@
       "id": "gemini-2.0-flash-live-001",
       "provider": "google",
       "shutdown": "2025-12-09",
-      "replacement": "gemini-3.8-live"
+      "replacement": "gemini-4-live"
     },
     {
       "id": "gemini-3.1-flash-live-preview",
       "provider": "google",
-      "shutdown": "2026-11-17",
-      "replacement": "gemini-3.8-live"
+      "shutdown": null,
+      "replacement": "gemini-live-1"
     },
     {
       "id": "gemini-2.5-flash-native-audio-preview-12-2025",
       "provider": "google",
-      "shutdown": "2026-11-17",
-      "replacement": "gemini-3.8-live"
+      "shutdown": "2027-03-31",
+      "replacement": "gemini-live-1"
     },
     {
       "id": "gemini-live-2.5-flash-preview",
       "provider": "google",
       "shutdown": "2025-12-09",
-      "replacement": "gemini-3.8-live"
+      "replacement": "gemini-4-live"
     },
     {
       "id": "gemini-2.5-flash-preview-tts",
       "provider": "google",
-      "shutdown": "2026-11-17",
+      "shutdown": "2027-01-30",
       "replacement": "gemini-3.8-flash-tts"
     },
     {
       "id": "gemini-2.5-pro-preview-tts",
       "provider": "google",
-      "shutdown": "2026-11-17",
+      "shutdown": "2027-01-30",
       "replacement": "gemini-3.8-flash-tts"
     },
     {
       "id": "gemini-embedding-001",
       "provider": "google",
       "shutdown": "2028-05-14",
+      "replacement": "gemini-embedding-2"
+    },
+    {
+      "id": "gemini-embedding-2-preview",
+      "provider": "google",
+      "shutdown": "2026-11-06",
       "replacement": "gemini-embedding-2"
     },
     {
@@ -1244,7 +1348,7 @@
       "id": "gemini-3.1-flash-image-preview",
       "provider": "google",
       "shutdown": "2026-06-25",
-      "replacement": "gemini-nano-banana-2.1"
+      "replacement": "gemini-nano-banana-3"
     },
     {
       "id": "gemini-3-pro-image-preview",
@@ -1256,103 +1360,114 @@
       "id": "gemini-2.5-flash-image-preview",
       "provider": "google",
       "shutdown": "2026-01-15",
-      "replacement": "gemini-nano-banana-2.1"
+      "replacement": "gemini-nano-banana-3"
     },
     {
       "id": "gemini-2.0-flash-preview-image-generation",
       "provider": "google",
       "shutdown": "2025-11-14",
-      "replacement": "gemini-nano-banana-2.1"
+      "replacement": "gemini-nano-banana-3"
     },
     {
       "id": "imagen-4.0-generate-001",
       "provider": "google",
       "shutdown": "2026-08-17",
-      "replacement": "gemini-nano-banana-2.1"
+      "replacement": "gemini-nano-banana-3"
     },
     {
       "id": "imagen-4.0-ultra-generate-001",
       "provider": "google",
       "shutdown": "2026-08-17",
-      "replacement": "gemini-nano-banana-2.1"
+      "replacement": "gemini-nano-banana-3"
     },
     {
       "id": "imagen-4.0-fast-generate-001",
       "provider": "google",
       "shutdown": "2026-08-17",
-      "replacement": "gemini-nano-banana-2.1"
+      "replacement": "gemini-nano-banana-3"
     },
     {
       "id": "imagen-3.0-generate-002",
       "provider": "google",
       "shutdown": "2025-11-10",
-      "replacement": "gemini-nano-banana-2.1"
+      "replacement": "gemini-nano-banana-3"
     },
     {
       "id": "imagen-4.0-generate-preview-06-06",
       "provider": "google",
       "shutdown": "2026-02-17",
-      "replacement": "gemini-nano-banana-2.1"
+      "replacement": "gemini-nano-banana-3"
     },
     {
       "id": "imagen-4.0-ultra-generate-preview-06-06",
       "provider": "google",
       "shutdown": "2026-02-17",
-      "replacement": "gemini-nano-banana-2.1"
+      "replacement": "gemini-nano-banana-3"
     },
     {
       "id": "veo-3.0-generate-001",
       "provider": "google",
       "shutdown": "2026-06-30",
-      "replacement": "gemini-omni-1.1-flash"
+      "replacement": "gemini-omni-1.2-flash"
     },
     {
       "id": "veo-3.0-fast-generate-001",
       "provider": "google",
       "shutdown": "2026-06-30",
-      "replacement": "gemini-omni-1.1-flash"
+      "replacement": "gemini-omni-1.2-flash"
     },
     {
       "id": "veo-2.0-generate-001",
       "provider": "google",
       "shutdown": "2026-06-30",
-      "replacement": "gemini-omni-1.1-flash"
+      "replacement": "gemini-omni-1.2-flash"
     },
     {
       "id": "veo-3.1-lite-generate-preview",
       "provider": "google",
       "shutdown": "2026-10-22",
-      "replacement": "gemini-omni-1.1-flash"
+      "replacement": "gemini-omni-1.2-flash"
     },
     {
       "id": "veo-3.1-generate-preview",
       "provider": "google",
       "shutdown": "2026-10-22",
-      "replacement": "gemini-omni-1.1-flash"
+      "replacement": "gemini-omni-1.2-flash"
     },
     {
       "id": "veo-3.1-fast-generate-preview",
       "provider": "google",
       "shutdown": "2026-10-22",
-      "replacement": "gemini-omni-1.1-flash"
+      "replacement": "gemini-omni-1.2-flash"
     },
     {
       "id": "veo-3.0-generate-preview",
       "provider": "google",
       "shutdown": "2025-11-12",
-      "replacement": "gemini-omni-1.1-flash"
+      "replacement": "gemini-omni-1.2-flash"
     },
     {
       "id": "veo-3.0-fast-generate-preview",
       "provider": "google",
       "shutdown": "2025-11-12",
-      "replacement": "gemini-omni-1.1-flash"
+      "replacement": "gemini-omni-1.2-flash"
+    },
+    {
+      "id": "gemini-omni-1.1-flash",
+      "provider": "google",
+      "shutdown": "2026-12-10",
+      "replacement": "gemini-omni-1.2-flash"
     },
     {
       "id": "gemini-omni-flash-preview",
       "provider": "google",
       "shutdown": "2026-10-22",
-      "replacement": "gemini-omni-1.1-flash"
+      "replacement": "gemini-omni-1.2-flash"
+    },
+    {
+      "id": "lyria-realtime-exp",
+      "provider": "google",
+      "shutdown": "2026-12-15"
     },
     {
       "id": "gemini-robotics-er-1.6-preview",
@@ -1371,6 +1486,12 @@
       "provider": "google",
       "shutdown": "2026-10-23",
       "replacement": "deep-research-preview-04-2026"
+    },
+    {
+      "id": "antigravity-preview-05-2026",
+      "provider": "google",
+      "shutdown": "2026-10-05",
+      "replacement": "antigravity-preview-09-2026"
     }
   ]
 }
