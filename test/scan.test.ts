@@ -152,6 +152,16 @@ describe("scanPaths", () => {
     ]);
   });
 
+  it("skips build folders inside the scanned folder, not above it", async () => {
+    const root = join(dir, "build", "project");
+    mkdirSync(join(root, "dist"), { recursive: true });
+    writeFileSync(join(root, "app.ts"), `"claude-3-opus-20240229"`);
+    writeFileSync(join(root, "dist", "app.js"), `"claude-3-opus-20240229"`);
+    const names = async (path: string) => (await scanPaths([path], MODELS, { today: TODAY })).map((f) => f.file.split("/").pop());
+    assert.deepEqual(await names(root), ["app.ts"]);
+    assert.deepEqual(await names(join(root, "dist", "app.js")), ["app.js"]);
+  });
+
   it("honors ignore globs", async () => {
     const findings = await scanPaths([dir], MODELS, { today: TODAY, ignore: ["*.md"] });
     assert.equal(findings.length, 1);

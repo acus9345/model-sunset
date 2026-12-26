@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented here. This project follows [Semantic Versioning](https://semver.org/). Changes to `data/models.json` alone don't get a release; the CLI downloads the list.
 
+## [Unreleased]
+
+### Fixed
+
+- A project checked out below a folder named `build`, `out`, `target`, `vendor` or another skipped name is scanned. Every file was skipped, and the result was "No retired or deprecated model IDs found". A file or folder you name on the command line is scanned too, whatever it's called.
+
 ## [0.1.0] - 2026-10-29
 
 ### Added

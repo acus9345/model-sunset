@@ -1,6 +1,6 @@
 import { execFile } from "node:child_process";
 import { open, readdir, stat } from "node:fs/promises";
-import { join, relative, resolve, sep } from "node:path";
+import { basename, join, relative, resolve, sep } from "node:path";
 import type { ModelEntry } from "./data.js";
 
 export type Status = "retired" | "deprecated";
@@ -133,15 +133,16 @@ export async function listFiles(paths: string[], options: ListOptions = {}): Pro
       files.add(resolve(p));
       continue;
     }
-    const fromGit = await gitFiles(p);
-    for (const f of fromGit ?? (await walk(resolve(p)))) files.add(f);
+    const root = resolve(p);
+    for (const f of (await gitFiles(p)) ?? (await walk(root))) {
+      // Only folders below the scanned one count: the checkout itself can live in `/home/ci/build`.
+      if (!relative(root, f).split(sep).some((part) => SKIP_DIRS.has(part))) files.add(f);
+    }
   }
   return [...files]
     .filter((f) => {
-      const parts = f.split(sep);
-      const name = parts[parts.length - 1]!;
+      const name = basename(f);
       if (SKIP_FILES.has(name) || BINARY_EXT.test(name) || /\.min\.(js|css)$/.test(name)) return false;
-      if (parts.some((part) => SKIP_DIRS.has(part))) return false;
       const rel = displayPath(f);
       return !ignore.some((re) => re.test(rel));
     })
