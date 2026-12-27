@@ -2,7 +2,7 @@
 
 All notable changes to this project are documented here. This project follows [Semantic Versioning](https://semver.org/). Changes to `data/models.json` alone don't get a release; the CLI downloads the list.
 
-## [Unreleased]
+## [0.1.1] - 2026-12-27
 
 ### Fixed
 
@@ -19,4 +19,5 @@ All notable changes to this project are documented here. This project follows [S
 - GitHub Action that annotates files, writes a job summary and keeps an issue up to date.
 - Library API: `loadData`, `scanPaths`, `scanText`, `createMatcher` and formatters.
 
+[0.1.1]: https://github.com/acus9345/model-sunset/releases/tag/v0.1.1
 [0.1.0]: https://github.com/acus9345/model-sunset/releases/tag/v0.1.0

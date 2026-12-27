@@ -1,6 +1,6 @@
 {
   "name": "model-sunset",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Find hardcoded LLM model IDs in your code and warn when one is retired or about to be. Covers Anthropic, OpenAI and Google, with a shutdown list that updates without a new release.",
   "keywords": [
     "llm",
